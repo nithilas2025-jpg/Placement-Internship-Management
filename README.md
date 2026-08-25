@@ -2,13 +2,13 @@
 A database-based system to manage student placements and internships.
 # Placement & Internship Management System
 
-## 📌 Project Overview
+##  Project Overview
 
 The Placement & Internship Management System is a database-based application designed to manage student placement and internship activities.
 
 The system stores student details, company information, job and internship opportunities, applications, interviews, and selection details in a structured database.
 
-## 🎯 Objectives
+## Objectives
 
 - Manage student information
 - Maintain company details
@@ -18,7 +18,7 @@ The system stores student details, company information, job and internship oppor
 - Track selected students and package details
 - Generate placement-related reports
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Oracle Database
 - SQL / SQL*Plus
